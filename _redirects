@@ -1,0 +1,3 @@
+# Cloudflare Pages : l accueil n existe qu a une adresse (évite le doublon / et /accueil pour Google)
+/accueil / 301
+/en/accueil /en/ 301

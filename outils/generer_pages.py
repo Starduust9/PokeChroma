@@ -237,6 +237,8 @@ def page_en(adresse_fr, fichier, indexer):
 faites = []
 os.makedirs("en", exist_ok=True)
 for adresse, fichier, titre, description, indexer in PAGES:
+    if adresse == "/accueil":        # l'accueil est servi à « / » (/accueil redirige, voir _redirects)
+        continue
     nom = adresse.strip("/") + ".html"
     open(nom, "w", encoding="utf-8").write(page(adresse, fichier, titre, description, indexer))
     open(os.path.join("en", nom), "w", encoding="utf-8").write(page_en(adresse, fichier, indexer))

@@ -647,3 +647,14 @@ body.pc-aide-ouverte { overflow: hidden; }
 .pc-sugg-l img, .pc-sugg-l span { width: 32px; height: 32px; object-fit: contain; flex: none; }
 .pc-sugg-l:hover, .pc-sugg-sel { background: #282a36; }
 .pc-sugg-sel { outline: 1px solid #ffd75e; }
+
+/* page d'accueil : sections de contenu sous le message de bienvenue */
+#main-page .pc-acc { max-width: 900px; margin: 0 auto; text-align: left; }
+#main-page .pc-acc-bloc { color: #f8f8f2; width: auto !important; }
+#main-page .pc-acc-bloc h2 { color: #ffd75e; font-size: 20px; margin-bottom: 10px; }
+#main-page .pc-acc-bloc h3 { font-size: 16px; color: #ffd75e; margin: 12px 0 4px; }
+#main-page .pc-acc-bloc p, #main-page .pc-acc-bloc li { font-size: 16px; line-height: 1.6; }
+#main-page .pc-acc-bloc a { color: #8fc7ff; }
+#main-page .pc-acc-table { margin: 8px 0; }
+#main-page .pc-acc-table td:last-child, #main-page .pc-acc-table th:last-child { text-align: right; white-space: nowrap; font-weight: bold; color: #ffd75e; }
+#main-page .pc-acc-petit { font-size: 14px !important; color: #c4c8d8; }
